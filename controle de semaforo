@@ -1,0 +1,24 @@
+
+cor = input("Digite a cor do semáforo (verde, amarelo, vermelho): ").strip().lower()
+velocidade = float(input("Digite a velocidade do veículo (km/h): "))
+
+
+infracoes = []
+
+
+if cor == "vermelho":
+    infracoes.append("Infração por avanço de sinal.")
+
+
+if 66 < velocidade < 81:
+    infracoes.append("Infração grave por excesso de velocidade.")
+elif velocidade >= 81:
+    infracoes.append("Infração gravíssima por excesso de velocidade.")
+
+
+if not infracoes:
+    print("Nenhuma infração cometida.")
+else:
+    print("Infrações cometidas:")
+    for infracao in infracoes:
+        print(infracao)
